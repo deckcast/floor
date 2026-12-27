@@ -4,7 +4,7 @@
 
 namespace dc::floor {
 
-/// Vox uses 8650 as its port, so that the two programs can run on one computer.
+/// Vox uses 8650 and 8660 as its ports, so that the two programs can run on one computer.
 venue_ui::VenueProgramInfo program_info() {
     using venue_screens::ScreenShow;
     return {.application = {.program = "deckcast-floor",
@@ -15,7 +15,8 @@ venue_ui::VenueProgramInfo program_info() {
                             .mode = ui::Mode::light},
             .name = "Floor",
             .port = 8651,
-            .shows = {ScreenShow::video, ScreenShow::name, ScreenShow::black}};
+            .shows = {ScreenShow::video, ScreenShow::name, ScreenShow::black},
+            .guest_port = 8661};
 }
 
 }  // namespace dc::floor
