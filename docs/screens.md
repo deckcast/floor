@@ -64,6 +64,7 @@ Do not give the file with the key to other persons. When you remove the folder, 
 
 | Option | Function |
 | --- | --- |
-| `--port N` | Uses a different port. The default is 8651 |
+| `--port N` | Uses a different port for the screens. The default is 8651 |
+| `--guest-port N` | Uses a different port for the [phones of the guests](guests.md). The default is 8661 |
 | `--dark`, `--light` | Starts in this mode |
 | `--version`, `--licenses` | Writes the version or the licences |
