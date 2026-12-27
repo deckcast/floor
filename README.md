@@ -1,1 +1,9 @@
-# floor
+# DeckCast Floor
+
+DeckCast Floor is the DJ program of the DeckCast suite. This first version controls the screens of the room: the staff adds a screen with the code that it shows, selects what each screen shows, and sends messages to the guests. The decks and the music come next. It runs on Windows, Linux and macOS.
+
+Floor is free software under the [GNU GPL, version 3 or later](LICENSE).
+
+![The screens in the room](docs/images/screens-light.png)
+
+For the details, read [docs/](docs/README.md). For the plan, read [docs/roadmap.md](docs/roadmap.md).
